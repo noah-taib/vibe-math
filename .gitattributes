@@ -1,0 +1,3 @@
+# Lean tools write LF line endings. Without this, Git on Windows converts them
+# and `lake exe mk_all --check` reports VibeMath.lean as out of date.
+* text=auto eol=lf
