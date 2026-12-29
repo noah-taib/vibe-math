@@ -1,0 +1,9 @@
+# Build artifacts and caches
+.lake/
+.cache/
+.DS_Store
+**/__pycache__/
+
+# Secrets
+.env
+.env.*

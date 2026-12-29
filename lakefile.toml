@@ -1,0 +1,21 @@
+name = "vibe-math"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["VibeMath"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+# Mathlib's own copyright header format does not apply to this project.
+weak.linter.style.header = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "VibeMath"
+requiresModuleSystem = true

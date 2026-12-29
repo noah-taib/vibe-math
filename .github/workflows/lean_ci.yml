@@ -1,0 +1,28 @@
+name: Lean CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build and audit proofs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build with --wfail and audit axioms
+        uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: "auto"
+          build-args: "--wfail"
+          # Fails if any declaration depends on an axiom other than
+          # propext, Classical.choice, or Quot.sound.
+          axiom-audit: true
+          # The audit only sees modules reachable from VibeMath.lean, so also
+          # fail if a file is missing from its import list.
+          mk_all-check: true
