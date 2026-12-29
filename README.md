@@ -126,6 +126,8 @@ Read the statement carefully before you approve it. Lean checks the proof, but o
 | Theorem | Statement | File |
 | --- | --- | --- |
 | `gauss_sum` | `2 * (∑ i ∈ Finset.range (n + 1), i) = n * (n + 1)` | [Warmup.lean](VibeMath/DiscreteAndNumberTheory/Warmup.lean) |
+| `exists_prime_dvd_mod_four_eq_three` | If `m % 4 = 3`, some prime `p` divides `m` and has `p % 4 = 3` | [PrimesThreeModFour.lean](VibeMath/DiscreteAndNumberTheory/PrimesThreeModFour.lean) |
+| `exists_prime_gt_mod_four_eq_three` | For every `n` there is a prime `p > n` with `p % 4 = 3`, so there are infinitely many | [PrimesThreeModFour.lean](VibeMath/DiscreteAndNumberTheory/PrimesThreeModFour.lean) |
 | `lo_le_midpoint` | `lo ≤ lo + (hi - lo) / 2` | [Midpoint.lean](VibeMath/AlgorithmsVerified/Midpoint.lean) |
 | `midpoint_le_hi` | `lo + (hi - lo) / 2 ≤ hi` when `lo ≤ hi` | [Midpoint.lean](VibeMath/AlgorithmsVerified/Midpoint.lean) |
 | `midpoint_eq_average` | `lo + (hi - lo) / 2 = (lo + hi) / 2` when `lo ≤ hi` | [Midpoint.lean](VibeMath/AlgorithmsVerified/Midpoint.lean) |
