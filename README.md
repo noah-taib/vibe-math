@@ -1,6 +1,6 @@
 # vibe-math
 
-[![Lean CI](https://github.com/breatherx/vibe-math/actions/workflows/lean_ci.yml/badge.svg?branch=main)](https://github.com/breatherx/vibe-math/actions/workflows/lean_ci.yml)
+[![Lean CI](https://github.com/noah-taib/vibe-math/actions/workflows/lean_ci.yml/badge.svg?branch=main)](https://github.com/noah-taib/vibe-math/actions/workflows/lean_ci.yml)
 ![Lean 4.37.1](https://img.shields.io/badge/Lean-4.37.1-blue)
 ![Mathlib v4.37.1](https://img.shields.io/badge/Mathlib-v4.37.1-blue)
 
@@ -51,7 +51,7 @@ Then close the terminal and open a new one, so that it can find the new `lake` c
 ### 2. Download the project and check the proofs
 
 ```bash
-git clone https://github.com/breatherx/vibe-math.git
+git clone https://github.com/noah-taib/vibe-math.git
 cd vibe-math
 lake exe cache get
 lake build --wfail
@@ -119,7 +119,7 @@ Read the statement carefully before you approve it. Lean checks the proof, but o
 
 ### 5. Share your proof
 
-[Fork this repository](https://github.com/breatherx/vibe-math/fork), push your file and the updated `VibeMath.lean` to a branch of your fork, and open a pull request. The checks under [Continuous integration](#continuous-integration) must pass. To report a mistake or suggest a problem, [open an issue](https://github.com/breatherx/vibe-math/issues).
+[Fork this repository](https://github.com/noah-taib/vibe-math/fork), push your file and the updated `VibeMath.lean` to a branch of your fork, and open a pull request. The checks under [Continuous integration](#continuous-integration) must pass. To report a mistake or suggest a problem, [open an issue](https://github.com/noah-taib/vibe-math/issues).
 
 ## What is proved
 
